@@ -1,0 +1,37 @@
+
+> @uangku/web@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.18
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 3.6s
+   Linting and checking validity of types ...
+
+./app/(dashboard)/budgets/page.tsx
+17:6  Warning: React Hook useEffect has a missing dependency: 'getBudgets'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(dashboard)/categories/page.tsx
+18:6  Warning: React Hook useEffect has a missing dependency: 'getCategories'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(dashboard)/goals/page.tsx
+17:6  Warning: React Hook useEffect has a missing dependency: 'getGoals'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(dashboard)/transactions/page.tsx
+18:6  Warning: React Hook useEffect has a missing dependency: 'getTransactions'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+Failed to compile.
+
+Type error: Invalid value for '--ignoreDeprecations'.
+
+Next.js build worker exited with code: 1 and signal: null
+npm error Lifecycle script `build` failed with error:
+npm error code 1
+npm error path D:\DATAKU DAN PRIVASIKU\uangku\apps\web
+npm error workspace @uangku/web@1.0.0
+npm error location D:\DATAKU DAN PRIVASIKU\uangku\apps\web
+npm error command failed
+npm error command C:\Windows\system32\cmd.exe /d /s /c next build
